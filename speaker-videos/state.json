@@ -451,6 +451,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Artificial_turf_at_Junior_League_Softball_Fields_and_Powers_Field": {
+      "identifier": "cochwy-Artificial_turf_at_Junior_League_Softball_Fields_and_Powers_Field",
+      "date": "2021-05-10",
+      "title": "Artificial turf at Junior League Softball Fields and Powers Field",
+      "repo": "therealwindycity/cheyenne-archives-2018-2021",
+      "release_tag": "speaker-videos-2021-05-10-owers_Field",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2021-05-10-owers_Field",
+      "index_path": "speaker-videos/2021-05-10_Artificial_turf_at_Junior_League_Softball_Fields_/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2021-05-10_Artificial_turf_at_Junior_League_Softball_Fields_/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
