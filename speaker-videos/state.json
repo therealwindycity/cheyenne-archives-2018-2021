@@ -438,6 +438,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Budget_Work_Session_-_Planning_and_Development_City_Engineer": {
+      "identifier": "cochwy-Budget_Work_Session_-_Planning_and_Development_City_Engineer",
+      "date": "2021-05-11",
+      "title": "Budget Work Session - Planning and Development & City Engineer",
+      "repo": "therealwindycity/cheyenne-archives-2018-2021",
+      "release_tag": "speaker-videos-2021-05-11-ty_Engineer",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2021-05-11-ty_Engineer",
+      "index_path": "speaker-videos/2021-05-11_Budget_Work_Session_-_Planning_and_Development_Ci/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2021-05-11_Budget_Work_Session_-_Planning_and_Development_Ci/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
