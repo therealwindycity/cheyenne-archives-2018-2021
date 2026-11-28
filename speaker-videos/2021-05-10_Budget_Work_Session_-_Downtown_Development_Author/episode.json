@@ -1,0 +1,21 @@
+{
+  "identifier": "cochwy-Budget_Work_Session_-_Downtown_Development_Authority_Animal_Shelter",
+  "title": "Budget Work Session - Downtown Development Authority & Animal Shelter",
+  "date": "2021-05-10",
+  "season": 10,
+  "repo": "therealwindycity/cheyenne-archives-2018-2021",
+  "release_tag": "speaker-videos-2021-05-10-mal_Shelter",
+  "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2021-05-10-mal_Shelter",
+  "archive_embed_url": "https://archive.org/embed/cochwy-Budget_Work_Session_-_Downtown_Development_Authority_Animal_Shelter",
+  "archive_stream_url": "https://archive.org/download/cochwy-Budget_Work_Session_-_Downtown_Development_Authority_Animal_Shelter/Budget_Work_Session_-_Downtown_Development_Authority_Animal_Shelter.mp4",
+  "cast": [
+    {
+      "speaker": "Speaker_01_Voice_Cluster_01",
+      "clips_count": 1,
+      "size_bytes": 316077649,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/download/speaker-videos-2021-05-10-mal_Shelter/Speaker_01_Voice_Cluster_01_01_clips.zip"
+    }
+  ],
+  "ordinances": [],
+  "turns_count": 1
+}
