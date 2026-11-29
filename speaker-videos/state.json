@@ -542,6 +542,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-6th_Penny_Work_Session_--_Community_Recreation_Events_Various_Projects": {
+      "identifier": "cochwy-6th_Penny_Work_Session_--_Community_Recreation_Events_Various_Projects",
+      "date": "2021-04-15",
+      "title": "6th Penny Work Session -- Community Recreation & Events Various Projects",
+      "repo": "therealwindycity/cheyenne-archives-2018-2021",
+      "release_tag": "speaker-videos-2021-04-15-us_Projects",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2021-04-15-us_Projects",
+      "index_path": "speaker-videos/2021-04-15_6th_Penny_Work_Session_--_Community_Recreation_Ev/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2021-04-15_6th_Penny_Work_Session_--_Community_Recreation_Ev/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
