@@ -555,6 +555,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-6th_Penny_Work_Session_--_Municipal_Building_Renovation_Project": {
+      "identifier": "cochwy-6th_Penny_Work_Session_--_Municipal_Building_Renovation_Project",
+      "date": "2021-04-12",
+      "title": "6th Penny Work Session -- Municipal Building Renovation Project",
+      "repo": "therealwindycity/cheyenne-archives-2018-2021",
+      "release_tag": "speaker-videos-2021-04-12-ion_Project",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2021-04-12-ion_Project",
+      "index_path": "speaker-videos/2021-04-12_6th_Penny_Work_Session_--_Municipal_Building_Reno/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2021-04-12_6th_Penny_Work_Session_--_Municipal_Building_Reno/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
