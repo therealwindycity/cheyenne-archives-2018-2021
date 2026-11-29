@@ -516,6 +516,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Committee_of_the_Whole_--_One_Percent_Specific_Purpose_Sales_and_Use_Tax": {
+      "identifier": "cochwy-Committee_of_the_Whole_--_One_Percent_Specific_Purpose_Sales_and_Use_Tax",
+      "date": "2021-04-22",
+      "title": "Committee of the Whole -- One Percent Specific Purpose Sales and Use Tax",
+      "repo": "therealwindycity/cheyenne-archives-2018-2021",
+      "release_tag": "speaker-videos-2021-04-22-and_Use_Tax",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2021-04-22-and_Use_Tax",
+      "index_path": "speaker-videos/2021-04-22_Committee_of_the_Whole_--_One_Percent_Specific_Pu/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2021-04-22_Committee_of_the_Whole_--_One_Percent_Specific_Pu/episode.json",
+      "speakers": 10,
+      "clips": 118,
+      "status": "published"
     }
   }
 }
