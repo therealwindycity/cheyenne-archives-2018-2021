@@ -529,6 +529,19 @@
       "speakers": 10,
       "clips": 118,
       "status": "published"
+    },
+    "cochwy-6th_Penny_Work_Session_--_Cheyenne_Road_Maintenance": {
+      "identifier": "cochwy-6th_Penny_Work_Session_--_Cheyenne_Road_Maintenance",
+      "date": "2021-04-21",
+      "title": "6th Penny Work Session -- Cheyenne Road Maintenance",
+      "repo": "therealwindycity/cheyenne-archives-2018-2021",
+      "release_tag": "speaker-videos-2021-04-21-Maintenance",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2021-04-21-Maintenance",
+      "index_path": "speaker-videos/2021-04-21_6th_Penny_Work_Session_--_Cheyenne_Road_Maintenan/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2021-04-21_6th_Penny_Work_Session_--_Cheyenne_Road_Maintenan/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
