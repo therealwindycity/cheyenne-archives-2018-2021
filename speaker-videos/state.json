@@ -568,6 +568,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-6th_Penny_Work_Session_--_Cheyenne_Police_Department_Radios_Digital_Storage": {
+      "identifier": "cochwy-6th_Penny_Work_Session_--_Cheyenne_Police_Department_Radios_Digital_Storage",
+      "date": "2021-04-12",
+      "title": "6th Penny Work Session -- Cheyenne Police Department Radios & Digital Storage",
+      "repo": "therealwindycity/cheyenne-archives-2018-2021",
+      "release_tag": "speaker-videos-2021-04-12-tal_Storage",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2021-04-12-tal_Storage",
+      "index_path": "speaker-videos/2021-04-12_6th_Penny_Work_Session_--_Cheyenne_Police_Departm/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2021-04-12_6th_Penny_Work_Session_--_Cheyenne_Police_Departm/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
