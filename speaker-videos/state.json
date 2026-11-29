@@ -503,6 +503,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Budget_Work_Session_-_Budget_Overview": {
+      "identifier": "cochwy-Budget_Work_Session_-_Budget_Overview",
+      "date": "2021-05-05",
+      "title": "Budget Work Session - Budget Overview",
+      "repo": "therealwindycity/cheyenne-archives-2018-2021",
+      "release_tag": "speaker-videos-2021-05-05-et_Overview",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2021-05-05-et_Overview",
+      "index_path": "speaker-videos/2021-05-05_Budget_Work_Session_-_Budget_Overview/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2021-05-05_Budget_Work_Session_-_Budget_Overview/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
