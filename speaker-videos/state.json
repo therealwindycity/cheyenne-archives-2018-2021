@@ -477,6 +477,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Budget_Work_Session_-_City_Attorney_Human_Resources_Municipal_Court_Youth_Alternatives": {
+      "identifier": "cochwy-Budget_Work_Session_-_City_Attorney_Human_Resources_Municipal_Court_Youth_Alternatives",
+      "date": "2021-05-07",
+      "title": "Budget Work Session - City Attorney, Human Resources, Municipal Court, & Youth Alternatives",
+      "repo": "therealwindycity/cheyenne-archives-2018-2021",
+      "release_tag": "speaker-videos-2021-05-07-lternatives",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2021-05-07-lternatives",
+      "index_path": "speaker-videos/2021-05-07_Budget_Work_Session_-_City_Attorney_Human_Resourc/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2021-05-07_Budget_Work_Session_-_City_Attorney_Human_Resourc/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
