@@ -1,0 +1,21 @@
+{
+  "identifier": "cochwy-6th_Penny_Work_Session_--_Cheyenne_Fire_Rescue_Department_Requests",
+  "title": "6th Penny Work Session -- Cheyenne Fire Rescue Department Requests",
+  "date": "2021-04-09",
+  "season": 10,
+  "repo": "therealwindycity/cheyenne-archives-2018-2021",
+  "release_tag": "speaker-videos-2021-04-09-nt_Requests",
+  "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2021-04-09-nt_Requests",
+  "archive_embed_url": "https://archive.org/embed/cochwy-6th_Penny_Work_Session_--_Cheyenne_Fire_Rescue_Department_Requests",
+  "archive_stream_url": "https://archive.org/download/cochwy-6th_Penny_Work_Session_--_Cheyenne_Fire_Rescue_Department_Requests/6th_Penny_Work_Session_--_Cheyenne_Fire_Rescue_Department_Requests.mp4",
+  "cast": [
+    {
+      "speaker": "Speaker_01_Voice_Cluster_01",
+      "clips_count": 1,
+      "size_bytes": 248726193,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/download/speaker-videos-2021-04-09-nt_Requests/Speaker_01_Voice_Cluster_01_01_clips.zip"
+    }
+  ],
+  "ordinances": [],
+  "turns_count": 1
+}
