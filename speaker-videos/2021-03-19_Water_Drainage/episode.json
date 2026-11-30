@@ -1,0 +1,21 @@
+{
+  "identifier": "cochwy-Water_Drainage",
+  "title": "Water Drainage",
+  "date": "2021-03-19",
+  "season": 10,
+  "repo": "therealwindycity/cheyenne-archives-2018-2021",
+  "release_tag": "speaker-videos-2021-03-19-er_Drainage",
+  "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2021-03-19-er_Drainage",
+  "archive_embed_url": "https://archive.org/embed/cochwy-Water_Drainage",
+  "archive_stream_url": "https://archive.org/download/cochwy-Water_Drainage/Water_Drainage.mp4",
+  "cast": [
+    {
+      "speaker": "Speaker_01_Voice_Cluster_01",
+      "clips_count": 1,
+      "size_bytes": 5716636,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/download/speaker-videos-2021-03-19-er_Drainage/Speaker_01_Voice_Cluster_01_01_clips.zip"
+    }
+  ],
+  "ordinances": [],
+  "turns_count": 1
+}
