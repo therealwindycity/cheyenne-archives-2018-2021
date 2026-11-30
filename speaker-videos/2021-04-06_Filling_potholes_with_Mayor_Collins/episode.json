@@ -1,0 +1,21 @@
+{
+  "identifier": "cochwy-Filling_potholes_with_Mayor_Collins",
+  "title": "Filling potholes with Mayor Collins",
+  "date": "2021-04-06",
+  "season": 10,
+  "repo": "therealwindycity/cheyenne-archives-2018-2021",
+  "release_tag": "speaker-videos-2021-04-06-yor_Collins",
+  "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2021-04-06-yor_Collins",
+  "archive_embed_url": "https://archive.org/embed/cochwy-Filling_potholes_with_Mayor_Collins",
+  "archive_stream_url": "https://archive.org/download/cochwy-Filling_potholes_with_Mayor_Collins/Filling_potholes_with_Mayor_Collins.mp4",
+  "cast": [
+    {
+      "speaker": "Speaker_01_Voice_Cluster_01",
+      "clips_count": 1,
+      "size_bytes": 25066144,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/download/speaker-videos-2021-04-06-yor_Collins/Speaker_01_Voice_Cluster_01_01_clips.zip"
+    }
+  ],
+  "ordinances": [],
+  "turns_count": 1
+}
