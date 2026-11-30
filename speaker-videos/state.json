@@ -620,6 +620,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Filling_potholes_with_Mayor_Collins": {
+      "identifier": "cochwy-Filling_potholes_with_Mayor_Collins",
+      "date": "2021-04-06",
+      "title": "Filling potholes with Mayor Collins",
+      "repo": "therealwindycity/cheyenne-archives-2018-2021",
+      "release_tag": "speaker-videos-2021-04-06-yor_Collins",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2021-04-06-yor_Collins",
+      "index_path": "speaker-videos/2021-04-06_Filling_potholes_with_Mayor_Collins/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2021-04-06_Filling_potholes_with_Mayor_Collins/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
