@@ -633,6 +633,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Cheyenne_City_Council_Regular_Meeting_3-22-21": {
+      "identifier": "cochwy-Cheyenne_City_Council_Regular_Meeting_3-22-21",
+      "date": "2021-03-23",
+      "title": "Cheyenne City Council - Regular Meeting - 3-22-21",
+      "repo": "therealwindycity/cheyenne-archives-2018-2021",
+      "release_tag": "speaker-videos-2021-03-23-ing_3-22-21",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2021-03-23-ing_3-22-21",
+      "index_path": "speaker-videos/2021-03-23_Cheyenne_City_Council_-_Regular_Meeting_-_3-22-21/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2021-03-23_Cheyenne_City_Council_-_Regular_Meeting_-_3-22-21/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
