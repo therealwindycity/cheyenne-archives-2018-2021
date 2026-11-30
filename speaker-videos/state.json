@@ -607,6 +607,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-6th_Penny_Work_Session_--_Downtown_Development_Authority_DDA_Alley_Enhancement_Project": {
+      "identifier": "cochwy-6th_Penny_Work_Session_--_Downtown_Development_Authority_DDA_Alley_Enhancement_Project",
+      "date": "2021-04-09",
+      "title": "6th Penny Work Session -- Downtown Development Authority (DDA) Alley Enhancement Project",
+      "repo": "therealwindycity/cheyenne-archives-2018-2021",
+      "release_tag": "speaker-videos-2021-04-09-ent_Project",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2021-04-09-ent_Project",
+      "index_path": "speaker-videos/2021-04-09_6th_Penny_Work_Session_--_Downtown_Development_Au/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2021-04-09_6th_Penny_Work_Session_--_Downtown_Development_Au/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
