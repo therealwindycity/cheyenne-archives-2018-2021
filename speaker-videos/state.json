@@ -659,6 +659,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Demo_by_Neglect_Public_Forum_Meeting": {
+      "identifier": "cochwy-Demo_by_Neglect_Public_Forum_Meeting",
+      "date": "2021-03-18",
+      "title": "Demo by Neglect Public Forum Meeting",
+      "repo": "therealwindycity/cheyenne-archives-2018-2021",
+      "release_tag": "speaker-videos-2021-03-18-rum_Meeting",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2021-03-18-rum_Meeting",
+      "index_path": "speaker-videos/2021-03-18_Demo_by_Neglect_Public_Forum_Meeting/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2021-03-18_Demo_by_Neglect_Public_Forum_Meeting/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
