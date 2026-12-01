@@ -685,6 +685,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Snow_Update_with_Mayor_Patrick_Collins_3_17_21": {
+      "identifier": "cochwy-Snow_Update_with_Mayor_Patrick_Collins_3_17_21",
+      "date": "2021-03-17",
+      "title": "Snow Update with Mayor Patrick Collins (3/17/21)",
+      "repo": "therealwindycity/cheyenne-archives-2018-2021",
+      "release_tag": "speaker-videos-2021-03-17-ins_3_17_21",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2021-03-17-ins_3_17_21",
+      "index_path": "speaker-videos/2021-03-17_Snow_Update_with_Mayor_Patrick_Collins_3_17_21/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2021-03-17_Snow_Update_with_Mayor_Patrick_Collins_3_17_21/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
