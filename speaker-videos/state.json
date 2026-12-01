@@ -698,6 +698,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-2021_Board_of_Public_Utilities_Goals_and_Planning_Presentation": {
+      "identifier": "cochwy-2021_Board_of_Public_Utilities_Goals_and_Planning_Presentation",
+      "date": "2021-03-08",
+      "title": "2021 Board of Public Utilities Goals and Planning Presentation",
+      "repo": "therealwindycity/cheyenne-archives-2018-2021",
+      "release_tag": "speaker-videos-2021-03-08-resentation",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2021-03-08-resentation",
+      "index_path": "speaker-videos/2021-03-08_2021_Board_of_Public_Utilities_Goals_and_Planning/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2021-03-08_2021_Board_of_Public_Utilities_Goals_and_Planning/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
