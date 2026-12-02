@@ -711,6 +711,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Cheyenne_City_Council_Committee_of_the_Whole_3-3-21": {
+      "identifier": "cochwy-Cheyenne_City_Council_Committee_of_the_Whole_3-3-21",
+      "date": "2021-03-04",
+      "title": "Cheyenne City Council - Committee of the Whole - 3-3-21",
+      "repo": "therealwindycity/cheyenne-archives-2018-2021",
+      "release_tag": "speaker-videos-2021-03-04-hole_3-3-21",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2021-03-04-hole_3-3-21",
+      "index_path": "speaker-videos/2021-03-04_Cheyenne_City_Council_-_Committee_of_the_Whole_-_/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2021-03-04_Cheyenne_City_Council_-_Committee_of_the_Whole_-_/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
