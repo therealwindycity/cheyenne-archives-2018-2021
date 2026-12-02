@@ -737,6 +737,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Cheyenne_City_Council_Regular_Meeting_2-8-21": {
+      "identifier": "cochwy-Cheyenne_City_Council_Regular_Meeting_2-8-21",
+      "date": "2021-02-09",
+      "title": "Cheyenne City Council - Regular Meeting - 2-8-21",
+      "repo": "therealwindycity/cheyenne-archives-2018-2021",
+      "release_tag": "speaker-videos-2021-02-09-ting_2-8-21",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2021-02-09-ting_2-8-21",
+      "index_path": "speaker-videos/2021-02-09_Cheyenne_City_Council_-_Regular_Meeting_-_2-8-21/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2021-02-09_Cheyenne_City_Council_-_Regular_Meeting_-_2-8-21/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
