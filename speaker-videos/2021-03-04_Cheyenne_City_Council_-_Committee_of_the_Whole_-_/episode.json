@@ -1,0 +1,21 @@
+{
+  "identifier": "cochwy-Cheyenne_City_Council_Committee_of_the_Whole_3-3-21",
+  "title": "Cheyenne City Council - Committee of the Whole - 3-3-21",
+  "date": "2021-03-04",
+  "season": 10,
+  "repo": "therealwindycity/cheyenne-archives-2018-2021",
+  "release_tag": "speaker-videos-2021-03-04-hole_3-3-21",
+  "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2021-03-04-hole_3-3-21",
+  "archive_embed_url": "https://archive.org/embed/cochwy-Cheyenne_City_Council_Committee_of_the_Whole_3-3-21",
+  "archive_stream_url": "https://archive.org/download/cochwy-Cheyenne_City_Council_Committee_of_the_Whole_3-3-21/Cheyenne_City_Council_Committee_of_the_Whole_3-3-21.mp4",
+  "cast": [
+    {
+      "speaker": "Speaker_01_Meeting_Chair",
+      "clips_count": 1,
+      "size_bytes": 64111608,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/download/speaker-videos-2021-03-04-hole_3-3-21/Speaker_01_Meeting_Chair_01_clips.zip"
+    }
+  ],
+  "ordinances": [],
+  "turns_count": 1
+}
