@@ -724,6 +724,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-West_Edge_Zoning_Workshop": {
+      "identifier": "cochwy-West_Edge_Zoning_Workshop",
+      "date": "2021-03-01",
+      "title": "West Edge Zoning Workshop",
+      "repo": "therealwindycity/cheyenne-archives-2018-2021",
+      "release_tag": "speaker-videos-2021-03-01-ng_Workshop",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2021-03-01-ng_Workshop",
+      "index_path": "speaker-videos/2021-03-01_West_Edge_Zoning_Workshop/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2021-03-01_West_Edge_Zoning_Workshop/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
