@@ -750,6 +750,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Cheyenne_Fire_Rescue_Recruitment_Video": {
+      "identifier": "cochwy-Cheyenne_Fire_Rescue_Recruitment_Video",
+      "date": "2021-02-05",
+      "title": "Cheyenne Fire Rescue Recruitment Video",
+      "repo": "therealwindycity/cheyenne-archives-2018-2021",
+      "release_tag": "speaker-videos-2021-02-05-tment_Video",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2021-02-05-tment_Video",
+      "index_path": "speaker-videos/2021-02-05_Cheyenne_Fire_Rescue_Recruitment_Video/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2021-02-05_Cheyenne_Fire_Rescue_Recruitment_Video/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
