@@ -1,0 +1,21 @@
+{
+  "identifier": "cochwy-Cheyenne_Fire_Rescue_Recruitment_Video",
+  "title": "Cheyenne Fire Rescue Recruitment Video",
+  "date": "2021-02-05",
+  "season": 10,
+  "repo": "therealwindycity/cheyenne-archives-2018-2021",
+  "release_tag": "speaker-videos-2021-02-05-tment_Video",
+  "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2021-02-05-tment_Video",
+  "archive_embed_url": "https://archive.org/embed/cochwy-Cheyenne_Fire_Rescue_Recruitment_Video",
+  "archive_stream_url": "https://archive.org/download/cochwy-Cheyenne_Fire_Rescue_Recruitment_Video/Cheyenne_Fire_Rescue_Recruitment_Video.mp4",
+  "cast": [
+    {
+      "speaker": "Speaker_01_Voice_Cluster_01",
+      "clips_count": 1,
+      "size_bytes": 20571995,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/download/speaker-videos-2021-02-05-tment_Video/Speaker_01_Voice_Cluster_01_01_clips.zip"
+    }
+  ],
+  "ordinances": [],
+  "turns_count": 1
+}
