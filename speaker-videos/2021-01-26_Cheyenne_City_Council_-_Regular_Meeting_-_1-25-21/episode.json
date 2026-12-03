@@ -1,0 +1,21 @@
+{
+  "identifier": "cochwy-Cheyenne_City_Council_Regular_Meeting_1-25-21",
+  "title": "Cheyenne City Council - Regular Meeting - 1-25-21",
+  "date": "2021-01-26",
+  "season": 10,
+  "repo": "therealwindycity/cheyenne-archives-2018-2021",
+  "release_tag": "speaker-videos-2021-01-26-ing_1-25-21",
+  "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2021-01-26-ing_1-25-21",
+  "archive_embed_url": "https://archive.org/embed/cochwy-Cheyenne_City_Council_Regular_Meeting_1-25-21",
+  "archive_stream_url": "https://archive.org/download/cochwy-Cheyenne_City_Council_Regular_Meeting_1-25-21/Cheyenne_City_Council_Regular_Meeting_1-25-21.mp4",
+  "cast": [
+    {
+      "speaker": "Speaker_01_Meeting_Chair",
+      "clips_count": 1,
+      "size_bytes": 183970381,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/download/speaker-videos-2021-01-26-ing_1-25-21/Speaker_01_Meeting_Chair_01_clips.zip"
+    }
+  ],
+  "ordinances": [],
+  "turns_count": 1
+}
