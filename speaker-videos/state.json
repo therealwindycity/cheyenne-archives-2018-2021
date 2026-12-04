@@ -880,6 +880,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Henderson_Ditch_Greenway_Groundbreaking_Ceremony": {
+      "identifier": "cochwy-Henderson_Ditch_Greenway_Groundbreaking_Ceremony",
+      "date": "2020-07-24",
+      "title": "Henderson Ditch Greenway Groundbreaking Ceremony",
+      "repo": "therealwindycity/cheyenne-archives-2018-2021",
+      "release_tag": "speaker-videos-2020-07-24-ng_Ceremony",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2020-07-24-ng_Ceremony",
+      "index_path": "speaker-videos/2020-07-24_Henderson_Ditch_Greenway_Groundbreaking_Ceremony/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2020-07-24_Henderson_Ditch_Greenway_Groundbreaking_Ceremony/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
