@@ -815,6 +815,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Disabled_American_Veterans_Day_proclamation": {
+      "identifier": "cochwy-Disabled_American_Veterans_Day_proclamation",
+      "date": "2020-09-25",
+      "title": "Disabled American Veterans Day proclamation",
+      "repo": "therealwindycity/cheyenne-archives-2018-2021",
+      "release_tag": "speaker-videos-2020-09-25-roclamation",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2020-09-25-roclamation",
+      "index_path": "speaker-videos/2020-09-25_Disabled_American_Veterans_Day_proclamation/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2020-09-25_Disabled_American_Veterans_Day_proclamation/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
