@@ -893,6 +893,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Wyoming_Teens_Take_2_Challenge_winner_-_Jaden_Moser": {
+      "identifier": "cochwy-Wyoming_Teens_Take_2_Challenge_winner_-_Jaden_Moser",
+      "date": "2020-07-01",
+      "title": "Wyoming Teens Take 2 Challenge winner - Jaden Moser",
+      "repo": "therealwindycity/cheyenne-archives-2018-2021",
+      "release_tag": "speaker-videos-2020-07-01-Jaden_Moser",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2020-07-01-Jaden_Moser",
+      "index_path": "speaker-videos/2020-07-01_Wyoming_Teens_Take_2_Challenge_winner_-_Jaden_Mos/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2020-07-01_Wyoming_Teens_Take_2_Challenge_winner_-_Jaden_Mos/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
