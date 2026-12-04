@@ -802,6 +802,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Cheyenne_snowplow_interview_with_Bill_Gonzales": {
+      "identifier": "cochwy-Cheyenne_snowplow_interview_with_Bill_Gonzales",
+      "date": "2020-11-20",
+      "title": "Cheyenne snowplow interview with Bill Gonzales",
+      "repo": "therealwindycity/cheyenne-archives-2018-2021",
+      "release_tag": "speaker-videos-2020-11-20-ll_Gonzales",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2020-11-20-ll_Gonzales",
+      "index_path": "speaker-videos/2020-11-20_Cheyenne_snowplow_interview_with_Bill_Gonzales/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2020-11-20_Cheyenne_snowplow_interview_with_Bill_Gonzales/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
