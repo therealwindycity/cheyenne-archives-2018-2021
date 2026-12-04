@@ -828,6 +828,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Day_of_Giving_Drive-Thru_Event": {
+      "identifier": "cochwy-Day_of_Giving_Drive-Thru_Event",
+      "date": "2020-09-22",
+      "title": "Day of Giving Drive-Thru Event",
+      "repo": "therealwindycity/cheyenne-archives-2018-2021",
+      "release_tag": "speaker-videos-2020-09-22-Thru_Event",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2020-09-22-Thru_Event",
+      "index_path": "speaker-videos/2020-09-22_Day_of_Giving_Drive-Thru_Event/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2020-09-22_Day_of_Giving_Drive-Thru_Event/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
