@@ -867,6 +867,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Construction_time_lapse_of_Judge_Joseph_M._Carey_Cheyenne_City_Center": {
+      "identifier": "cochwy-Construction_time_lapse_of_Judge_Joseph_M._Carey_Cheyenne_City_Center",
+      "date": "2020-08-11",
+      "title": "Construction time lapse of Judge Joseph M. Carey Cheyenne City Center",
+      "repo": "therealwindycity/cheyenne-archives-2018-2021",
+      "release_tag": "speaker-videos-2020-08-11-City_Center",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2020-08-11-City_Center",
+      "index_path": "speaker-videos/2020-08-11_Construction_time_lapse_of_Judge_Joseph_M._Carey_/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2020-08-11_Construction_time_lapse_of_Judge_Joseph_M._Carey_/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
