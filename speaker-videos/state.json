@@ -789,6 +789,19 @@
       "speakers": 9,
       "clips": 47,
       "status": "published"
+    },
+    "cochwy-City_of_Cheyenne_Sine_Die_and_Swearing_In_Ceremony": {
+      "identifier": "cochwy-City_of_Cheyenne_Sine_Die_and_Swearing_In_Ceremony",
+      "date": "2021-01-05",
+      "title": "City of Cheyenne Sine Die and Swearing In Ceremony",
+      "repo": "therealwindycity/cheyenne-archives-2018-2021",
+      "release_tag": "speaker-videos-2021-01-05-In_Ceremony",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2021-01-05-In_Ceremony",
+      "index_path": "speaker-videos/2021-01-05_City_of_Cheyenne_Sine_Die_and_Swearing_In_Ceremon/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2021-01-05_City_of_Cheyenne_Sine_Die_and_Swearing_In_Ceremon/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
