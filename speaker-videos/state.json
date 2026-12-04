@@ -854,6 +854,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Bridger_Walker_visits_Cheyenne_Fire_Rescue": {
+      "identifier": "cochwy-Bridger_Walker_visits_Cheyenne_Fire_Rescue",
+      "date": "2020-08-27",
+      "title": "Bridger Walker visits Cheyenne Fire Rescue",
+      "repo": "therealwindycity/cheyenne-archives-2018-2021",
+      "release_tag": "speaker-videos-2020-08-27-Fire_Rescue",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2020-08-27-Fire_Rescue",
+      "index_path": "speaker-videos/2020-08-27_Bridger_Walker_visits_Cheyenne_Fire_Rescue/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2020-08-27_Bridger_Walker_visits_Cheyenne_Fire_Rescue/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
