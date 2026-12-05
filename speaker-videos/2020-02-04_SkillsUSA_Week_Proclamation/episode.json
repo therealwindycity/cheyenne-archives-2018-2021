@@ -1,0 +1,21 @@
+{
+  "identifier": "cochwy-SkillsUSA_Week_Proclamation",
+  "title": "SkillsUSA Week Proclamation",
+  "date": "2020-02-04",
+  "season": 9,
+  "repo": "therealwindycity/cheyenne-archives-2018-2021",
+  "release_tag": "speaker-videos-2020-02-04-roclamation",
+  "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2020-02-04-roclamation",
+  "archive_embed_url": "https://archive.org/embed/cochwy-SkillsUSA_Week_Proclamation",
+  "archive_stream_url": "https://archive.org/download/cochwy-SkillsUSA_Week_Proclamation/SkillsUSA_Week_Proclamation.mp4",
+  "cast": [
+    {
+      "speaker": "Speaker_01_Voice_Cluster_01",
+      "clips_count": 1,
+      "size_bytes": 16393878,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/download/speaker-videos-2020-02-04-roclamation/Speaker_01_Voice_Cluster_01_01_clips.zip"
+    }
+  ],
+  "ordinances": [],
+  "turns_count": 1
+}
