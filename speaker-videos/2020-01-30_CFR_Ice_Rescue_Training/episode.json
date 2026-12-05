@@ -1,0 +1,21 @@
+{
+  "identifier": "cochwy-CFR_Ice_Rescue_Training",
+  "title": "CFR Ice Rescue Training",
+  "date": "2020-01-30",
+  "season": 9,
+  "repo": "therealwindycity/cheyenne-archives-2018-2021",
+  "release_tag": "speaker-videos-2020-01-30-ue_Training",
+  "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2020-01-30-ue_Training",
+  "archive_embed_url": "https://archive.org/embed/cochwy-CFR_Ice_Rescue_Training",
+  "archive_stream_url": "https://archive.org/download/cochwy-CFR_Ice_Rescue_Training/CFR_Ice_Rescue_Training.mp4",
+  "cast": [
+    {
+      "speaker": "Speaker_01_Voice_Cluster_01",
+      "clips_count": 1,
+      "size_bytes": 9286692,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/download/speaker-videos-2020-01-30-ue_Training/Speaker_01_Voice_Cluster_01_01_clips.zip"
+    }
+  ],
+  "ordinances": [],
+  "turns_count": 1
+}
