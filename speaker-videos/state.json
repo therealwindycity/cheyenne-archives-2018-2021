@@ -932,6 +932,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-SkillsUSA_Week_Proclamation": {
+      "identifier": "cochwy-SkillsUSA_Week_Proclamation",
+      "date": "2020-02-04",
+      "title": "SkillsUSA Week Proclamation",
+      "repo": "therealwindycity/cheyenne-archives-2018-2021",
+      "release_tag": "speaker-videos-2020-02-04-roclamation",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2020-02-04-roclamation",
+      "index_path": "speaker-videos/2020-02-04_SkillsUSA_Week_Proclamation/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2020-02-04_SkillsUSA_Week_Proclamation/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
