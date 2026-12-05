@@ -997,6 +997,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-National_Apprenticeship_Week_Proclamation": {
+      "identifier": "cochwy-National_Apprenticeship_Week_Proclamation",
+      "date": "2019-11-15",
+      "title": "National Apprenticeship Week Proclamation",
+      "repo": "therealwindycity/cheyenne-archives-2018-2021",
+      "release_tag": "speaker-videos-2019-11-15-roclamation",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2019-11-15-roclamation",
+      "index_path": "speaker-videos/2019-11-15_National_Apprenticeship_Week_Proclamation/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2019-11-15_National_Apprenticeship_Week_Proclamation/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
