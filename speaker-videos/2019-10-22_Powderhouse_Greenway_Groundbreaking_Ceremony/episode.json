@@ -1,0 +1,21 @@
+{
+  "identifier": "cochwy-Powderhouse_Greenway_Groundbreaking_Ceremony",
+  "title": "Powderhouse Greenway Groundbreaking Ceremony",
+  "date": "2019-10-22",
+  "season": 8,
+  "repo": "therealwindycity/cheyenne-archives-2018-2021",
+  "release_tag": "speaker-videos-2019-10-22-ng_Ceremony",
+  "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2019-10-22-ng_Ceremony",
+  "archive_embed_url": "https://archive.org/embed/cochwy-Powderhouse_Greenway_Groundbreaking_Ceremony",
+  "archive_stream_url": "https://archive.org/download/cochwy-Powderhouse_Greenway_Groundbreaking_Ceremony/Powderhouse_Greenway_Groundbreaking_Ceremony.mp4",
+  "cast": [
+    {
+      "speaker": "Speaker_01_Voice_Cluster_01",
+      "clips_count": 1,
+      "size_bytes": 28599702,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/download/speaker-videos-2019-10-22-ng_Ceremony/Speaker_01_Voice_Cluster_01_01_clips.zip"
+    }
+  ],
+  "ordinances": [],
+  "turns_count": 1
+}
