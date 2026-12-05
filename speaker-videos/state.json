@@ -906,6 +906,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Community_Update_with_Mayor_Orr": {
+      "identifier": "cochwy-Community_Update_with_Mayor_Orr",
+      "date": "2020-03-18",
+      "title": "Community Update with Mayor Orr",
+      "repo": "therealwindycity/cheyenne-archives-2018-2021",
+      "release_tag": "speaker-videos-2020-03-18-h_Mayor_Orr",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2020-03-18-h_Mayor_Orr",
+      "index_path": "speaker-videos/2020-03-18_Community_Update_with_Mayor_Orr/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2020-03-18_Community_Update_with_Mayor_Orr/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
