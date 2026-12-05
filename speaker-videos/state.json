@@ -958,6 +958,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Tony_Ross_Swearing-In_Ceremony": {
+      "identifier": "cochwy-Tony_Ross_Swearing-In_Ceremony",
+      "date": "2020-01-04",
+      "title": "Tony Ross Swearing-In Ceremony",
+      "repo": "therealwindycity/cheyenne-archives-2018-2021",
+      "release_tag": "speaker-videos-2020-01-04-In_Ceremony",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2020-01-04-In_Ceremony",
+      "index_path": "speaker-videos/2020-01-04_Tony_Ross_Swearing-In_Ceremony/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2020-01-04_Tony_Ross_Swearing-In_Ceremony/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
