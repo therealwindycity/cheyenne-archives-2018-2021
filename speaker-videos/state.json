@@ -919,6 +919,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Special_City_Council_Meeting_-_Collective_Labor_Bargaining_with_Cheyenne_Professional_Fire": {
+      "identifier": "cochwy-Special_City_Council_Meeting_-_Collective_Labor_Bargaining_with_Cheyenne_Professional_Fire",
+      "date": "2020-02-25",
+      "title": "Special City Council Meeting - Collective Labor Bargaining with Cheyenne Professional Firefighters",
+      "repo": "therealwindycity/cheyenne-archives-2018-2021",
+      "release_tag": "speaker-videos-2020-02-25-sional_Fire",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2020-02-25-sional_Fire",
+      "index_path": "speaker-videos/2020-02-25_Special_City_Council_Meeting_-_Collective_Labor_B/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2020-02-25_Special_City_Council_Meeting_-_Collective_Labor_B/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
