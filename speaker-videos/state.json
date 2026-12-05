@@ -971,6 +971,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-St._Mary_s_Christmas_Carolers": {
+      "identifier": "cochwy-St._Mary_s_Christmas_Carolers",
+      "date": "2019-12-19",
+      "title": "St. Mary's Christmas Carolers",
+      "repo": "therealwindycity/cheyenne-archives-2018-2021",
+      "release_tag": "speaker-videos-2019-12-19-as_Carolers",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2019-12-19-as_Carolers",
+      "index_path": "speaker-videos/2019-12-19_St._Mary_s_Christmas_Carolers/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2019-12-19_St._Mary_s_Christmas_Carolers/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
