@@ -1101,6 +1101,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Cheyenne_Fire_Rescue_CFR_Swearing-In_Ceremony": {
+      "identifier": "cochwy-Cheyenne_Fire_Rescue_CFR_Swearing-In_Ceremony",
+      "date": "2019-08-26",
+      "title": "Cheyenne Fire Rescue (CFR) Swearing-In Ceremony",
+      "repo": "therealwindycity/cheyenne-archives-2018-2021",
+      "release_tag": "speaker-videos-2019-08-26-In_Ceremony",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2019-08-26-In_Ceremony",
+      "index_path": "speaker-videos/2019-08-26_Cheyenne_Fire_Rescue_CFR_Swearing-In_Ceremony/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2019-08-26_Cheyenne_Fire_Rescue_CFR_Swearing-In_Ceremony/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
