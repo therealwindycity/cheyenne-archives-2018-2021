@@ -1,0 +1,21 @@
+{
+  "identifier": "cochwy-Bryce_Meredith_-_Key_to_the_City",
+  "title": "Bryce Meredith - Key to the City",
+  "date": "2019-07-29",
+  "season": 8,
+  "repo": "therealwindycity/cheyenne-archives-2018-2021",
+  "release_tag": "speaker-videos-2019-07-29-to_the_City",
+  "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2019-07-29-to_the_City",
+  "archive_embed_url": "https://archive.org/embed/cochwy-Bryce_Meredith_-_Key_to_the_City",
+  "archive_stream_url": "https://archive.org/download/cochwy-Bryce_Meredith_-_Key_to_the_City/Bryce_Meredith_-_Key_to_the_City.mp4",
+  "cast": [
+    {
+      "speaker": "Speaker_01_Voice_Cluster_01",
+      "clips_count": 1,
+      "size_bytes": 24002073,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/download/speaker-videos-2019-07-29-to_the_City/Speaker_01_Voice_Cluster_01_01_clips.zip"
+    }
+  ],
+  "ordinances": [],
+  "turns_count": 1
+}
