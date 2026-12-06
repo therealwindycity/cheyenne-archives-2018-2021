@@ -1119,6 +1119,19 @@
       "identifier": "cochwy-Fearless_Softball",
       "status": "skipped_empty_turns",
       "date": "2019-07-30"
+    },
+    "cochwy-Bryce_Meredith_-_Key_to_the_City": {
+      "identifier": "cochwy-Bryce_Meredith_-_Key_to_the_City",
+      "date": "2019-07-29",
+      "title": "Bryce Meredith - Key to the City",
+      "repo": "therealwindycity/cheyenne-archives-2018-2021",
+      "release_tag": "speaker-videos-2019-07-29-to_the_City",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2019-07-29-to_the_City",
+      "index_path": "speaker-videos/2019-07-29_Bryce_Meredith_-_Key_to_the_City/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2019-07-29_Bryce_Meredith_-_Key_to_the_City/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
