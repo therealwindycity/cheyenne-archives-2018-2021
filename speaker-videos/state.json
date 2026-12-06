@@ -1132,6 +1132,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Cheyenne_Frontier_Days_Parade": {
+      "identifier": "cochwy-Cheyenne_Frontier_Days_Parade",
+      "date": "2019-07-23",
+      "title": "Cheyenne Frontier Days Parade",
+      "repo": "therealwindycity/cheyenne-archives-2018-2021",
+      "release_tag": "speaker-videos-2019-07-23-Days_Parade",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2019-07-23-Days_Parade",
+      "index_path": "speaker-videos/2019-07-23_Cheyenne_Frontier_Days_Parade/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2019-07-23_Cheyenne_Frontier_Days_Parade/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
