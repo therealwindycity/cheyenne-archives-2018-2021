@@ -1,0 +1,21 @@
+{
+  "identifier": "cochwy-Cheyenne_U_Interview_Sydney_Burney",
+  "title": "Cheyenne U Interview (Sydney Burney)",
+  "date": "2019-09-05",
+  "season": 8,
+  "repo": "therealwindycity/cheyenne-archives-2018-2021",
+  "release_tag": "speaker-videos-2019-09-05-dney_Burney",
+  "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2019-09-05-dney_Burney",
+  "archive_embed_url": "https://archive.org/embed/cochwy-Cheyenne_U_Interview_Sydney_Burney",
+  "archive_stream_url": "https://archive.org/download/cochwy-Cheyenne_U_Interview_Sydney_Burney/Cheyenne_U_Interview_Sydney_Burney.mp4",
+  "cast": [
+    {
+      "speaker": "Speaker_01_Voice_Cluster_01",
+      "clips_count": 1,
+      "size_bytes": 20664393,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/download/speaker-videos-2019-09-05-dney_Burney/Speaker_01_Voice_Cluster_01_01_clips.zip"
+    }
+  ],
+  "ordinances": [],
+  "turns_count": 1
+}
