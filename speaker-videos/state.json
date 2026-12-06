@@ -1114,6 +1114,11 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Fearless_Softball": {
+      "identifier": "cochwy-Fearless_Softball",
+      "status": "skipped_empty_turns",
+      "date": "2019-07-30"
     }
   }
 }
