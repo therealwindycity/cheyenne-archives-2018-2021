@@ -1,0 +1,21 @@
+{
+  "identifier": "cochwy-National_Assisted_Living_Week_Proclamation",
+  "title": "National Assisted Living Week Proclamation",
+  "date": "2019-09-11",
+  "season": 8,
+  "repo": "therealwindycity/cheyenne-archives-2018-2021",
+  "release_tag": "speaker-videos-2019-09-11-roclamation",
+  "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2019-09-11-roclamation",
+  "archive_embed_url": "https://archive.org/embed/cochwy-National_Assisted_Living_Week_Proclamation",
+  "archive_stream_url": "https://archive.org/download/cochwy-National_Assisted_Living_Week_Proclamation/National_Assisted_Living_Week_Proclamation.mp4",
+  "cast": [
+    {
+      "speaker": "Speaker_01_Voice_Cluster_01",
+      "clips_count": 1,
+      "size_bytes": 15564211,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/download/speaker-videos-2019-09-11-roclamation/Speaker_01_Voice_Cluster_01_01_clips.zip"
+    }
+  ],
+  "ordinances": [],
+  "turns_count": 1
+}
