@@ -1075,6 +1075,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Cheyenne_U_Interview_Sydney_Burney": {
+      "identifier": "cochwy-Cheyenne_U_Interview_Sydney_Burney",
+      "date": "2019-09-05",
+      "title": "Cheyenne U Interview (Sydney Burney)",
+      "repo": "therealwindycity/cheyenne-archives-2018-2021",
+      "release_tag": "speaker-videos-2019-09-05-dney_Burney",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2019-09-05-dney_Burney",
+      "index_path": "speaker-videos/2019-09-05_Cheyenne_U_Interview_Sydney_Burney/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2019-09-05_Cheyenne_U_Interview_Sydney_Burney/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
