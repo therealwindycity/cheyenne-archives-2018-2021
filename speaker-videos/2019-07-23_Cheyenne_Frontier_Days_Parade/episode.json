@@ -1,0 +1,21 @@
+{
+  "identifier": "cochwy-Cheyenne_Frontier_Days_Parade",
+  "title": "Cheyenne Frontier Days Parade",
+  "date": "2019-07-23",
+  "season": 8,
+  "repo": "therealwindycity/cheyenne-archives-2018-2021",
+  "release_tag": "speaker-videos-2019-07-23-Days_Parade",
+  "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2019-07-23-Days_Parade",
+  "archive_embed_url": "https://archive.org/embed/cochwy-Cheyenne_Frontier_Days_Parade",
+  "archive_stream_url": "https://archive.org/download/cochwy-Cheyenne_Frontier_Days_Parade/Cheyenne_Frontier_Days_Parade.mp4",
+  "cast": [
+    {
+      "speaker": "Speaker_01_Voice_Cluster_01",
+      "clips_count": 1,
+      "size_bytes": 341281030,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/download/speaker-videos-2019-07-23-Days_Parade/Speaker_01_Voice_Cluster_01_01_clips.zip"
+    }
+  ],
+  "ordinances": [],
+  "turns_count": 1
+}
