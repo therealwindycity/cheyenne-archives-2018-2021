@@ -1036,6 +1036,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-White_Cane_Awareness_Day_Proclamation": {
+      "identifier": "cochwy-White_Cane_Awareness_Day_Proclamation",
+      "date": "2019-10-16",
+      "title": "White Cane Awareness Day Proclamation",
+      "repo": "therealwindycity/cheyenne-archives-2018-2021",
+      "release_tag": "speaker-videos-2019-10-16-roclamation",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2019-10-16-roclamation",
+      "index_path": "speaker-videos/2019-10-16_White_Cane_Awareness_Day_Proclamation/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2019-10-16_White_Cane_Awareness_Day_Proclamation/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
