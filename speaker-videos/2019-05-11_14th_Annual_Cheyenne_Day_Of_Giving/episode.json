@@ -1,0 +1,21 @@
+{
+  "identifier": "cochwy-14th_Annual_Cheyenne_Day_Of_Giving",
+  "title": "14th Annual Cheyenne Day Of Giving",
+  "date": "2019-05-11",
+  "season": 8,
+  "repo": "therealwindycity/cheyenne-archives-2018-2021",
+  "release_tag": "speaker-videos-2019-05-11-y_Of_Giving",
+  "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2019-05-11-y_Of_Giving",
+  "archive_embed_url": "https://archive.org/embed/cochwy-14th_Annual_Cheyenne_Day_Of_Giving",
+  "archive_stream_url": "https://archive.org/download/cochwy-14th_Annual_Cheyenne_Day_Of_Giving/14th_Annual_Cheyenne_Day_Of_Giving.mp4",
+  "cast": [
+    {
+      "speaker": "Speaker_01_Voice_Cluster_01",
+      "clips_count": 1,
+      "size_bytes": 22304939,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/download/speaker-videos-2019-05-11-y_Of_Giving/Speaker_01_Voice_Cluster_01_01_clips.zip"
+    }
+  ],
+  "ordinances": [],
+  "turns_count": 1
+}
