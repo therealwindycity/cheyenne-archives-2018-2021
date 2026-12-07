@@ -1158,6 +1158,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Wyoming_s_First_Habitat_Hero_Demonstration_Garden": {
+      "identifier": "cochwy-Wyoming_s_First_Habitat_Hero_Demonstration_Garden",
+      "date": "2019-05-16",
+      "title": "Wyoming's First Habitat Hero Demonstration Garden",
+      "repo": "therealwindycity/cheyenne-archives-2018-2021",
+      "release_tag": "speaker-videos-2019-05-16-tion_Garden",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2019-05-16-tion_Garden",
+      "index_path": "speaker-videos/2019-05-16_Wyoming_s_First_Habitat_Hero_Demonstration_Garden/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2019-05-16_Wyoming_s_First_Habitat_Hero_Demonstration_Garden/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
