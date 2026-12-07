@@ -1,0 +1,21 @@
+{
+  "identifier": "cochwy-Wyoming_s_First_Habitat_Hero_Demonstration_Garden",
+  "title": "Wyoming's First Habitat Hero Demonstration Garden",
+  "date": "2019-05-16",
+  "season": 8,
+  "repo": "therealwindycity/cheyenne-archives-2018-2021",
+  "release_tag": "speaker-videos-2019-05-16-tion_Garden",
+  "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2019-05-16-tion_Garden",
+  "archive_embed_url": "https://archive.org/embed/cochwy-Wyoming_s_First_Habitat_Hero_Demonstration_Garden",
+  "archive_stream_url": "https://archive.org/download/cochwy-Wyoming_s_First_Habitat_Hero_Demonstration_Garden/Wyoming_s_First_Habitat_Hero_Demonstration_Garden.mp4",
+  "cast": [
+    {
+      "speaker": "Speaker_01_Voice_Cluster_01",
+      "clips_count": 1,
+      "size_bytes": 2892699,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/download/speaker-videos-2019-05-16-tion_Garden/Speaker_01_Voice_Cluster_01_01_clips.zip"
+    }
+  ],
+  "ordinances": [],
+  "turns_count": 1
+}
