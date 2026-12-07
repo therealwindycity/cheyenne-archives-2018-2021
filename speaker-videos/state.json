@@ -1184,6 +1184,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Civic_Commons_construction_video": {
+      "identifier": "cochwy-Civic_Commons_construction_video",
+      "date": "2019-05-15",
+      "title": "Civic Commons construction video",
+      "repo": "therealwindycity/cheyenne-archives-2018-2021",
+      "release_tag": "speaker-videos-2019-05-15-ction_video",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2019-05-15-ction_video",
+      "index_path": "speaker-videos/2019-05-15_Civic_Commons_construction_video/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2019-05-15_Civic_Commons_construction_video/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
