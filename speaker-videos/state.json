@@ -1210,6 +1210,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Union_Pacific_s_Big_Boy_No._4014_Locomotive_Christening_Ceremony": {
+      "identifier": "cochwy-Union_Pacific_s_Big_Boy_No._4014_Locomotive_Christening_Ceremony",
+      "date": "2019-05-06",
+      "title": "Union Pacific\u2019s Big Boy No. 4014 Locomotive Christening Ceremony",
+      "repo": "therealwindycity/cheyenne-archives-2018-2021",
+      "release_tag": "speaker-videos-2019-05-06-ng_Ceremony",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2019-05-06-ng_Ceremony",
+      "index_path": "speaker-videos/2019-05-06_Union_Pacific_s_Big_Boy_No._4014_Locomotive_Chris/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2019-05-06_Union_Pacific_s_Big_Boy_No._4014_Locomotive_Chris/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
