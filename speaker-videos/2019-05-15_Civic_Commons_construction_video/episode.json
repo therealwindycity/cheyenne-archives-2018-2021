@@ -1,0 +1,21 @@
+{
+  "identifier": "cochwy-Civic_Commons_construction_video",
+  "title": "Civic Commons construction video",
+  "date": "2019-05-15",
+  "season": 8,
+  "repo": "therealwindycity/cheyenne-archives-2018-2021",
+  "release_tag": "speaker-videos-2019-05-15-ction_video",
+  "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2019-05-15-ction_video",
+  "archive_embed_url": "https://archive.org/embed/cochwy-Civic_Commons_construction_video",
+  "archive_stream_url": "https://archive.org/download/cochwy-Civic_Commons_construction_video/Civic_Commons_construction_video.mp4",
+  "cast": [
+    {
+      "speaker": "Speaker_01_Voice_Cluster_01",
+      "clips_count": 1,
+      "size_bytes": 15891746,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/download/speaker-videos-2019-05-15-ction_video/Speaker_01_Voice_Cluster_01_01_clips.zip"
+    }
+  ],
+  "ordinances": [],
+  "turns_count": 1
+}
