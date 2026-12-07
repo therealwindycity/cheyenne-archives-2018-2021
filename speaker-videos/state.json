@@ -1145,6 +1145,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Unaccompanied_Students_Initiative_-_Mayor_s_Youth_Council": {
+      "identifier": "cochwy-Unaccompanied_Students_Initiative_-_Mayor_s_Youth_Council",
+      "date": "2019-06-12",
+      "title": "Unaccompanied Students Initiative - Mayor's Youth Council",
+      "repo": "therealwindycity/cheyenne-archives-2018-2021",
+      "release_tag": "speaker-videos-2019-06-12-uth_Council",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2019-06-12-uth_Council",
+      "index_path": "speaker-videos/2019-06-12_Unaccompanied_Students_Initiative_-_Mayor_s_Youth/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2019-06-12_Unaccompanied_Students_Initiative_-_Mayor_s_Youth/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
