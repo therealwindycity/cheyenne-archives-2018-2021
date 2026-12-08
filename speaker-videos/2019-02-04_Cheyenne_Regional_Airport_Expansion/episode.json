@@ -1,0 +1,21 @@
+{
+  "identifier": "cochwy-Cheyenne_Regional_Airport_Expansion",
+  "title": "Cheyenne Regional Airport Expansion",
+  "date": "2019-02-04",
+  "season": 8,
+  "repo": "therealwindycity/cheyenne-archives-2018-2021",
+  "release_tag": "speaker-videos-2019-02-04-t_Expansion",
+  "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2019-02-04-t_Expansion",
+  "archive_embed_url": "https://archive.org/embed/cochwy-Cheyenne_Regional_Airport_Expansion",
+  "archive_stream_url": "https://archive.org/download/cochwy-Cheyenne_Regional_Airport_Expansion/Cheyenne_Regional_Airport_Expansion.mp4",
+  "cast": [
+    {
+      "speaker": "Speaker_01_Voice_Cluster_01",
+      "clips_count": 1,
+      "size_bytes": 20002228,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/download/speaker-videos-2019-02-04-t_Expansion/Speaker_01_Voice_Cluster_01_01_clips.zip"
+    }
+  ],
+  "ordinances": [],
+  "turns_count": 1
+}
