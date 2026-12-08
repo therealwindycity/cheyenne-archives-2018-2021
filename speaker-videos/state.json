@@ -1249,6 +1249,19 @@
       "speakers": 10,
       "clips": 152,
       "status": "published"
+    },
+    "cochwy-City_Council_Meeting_part_2_2_11_19": {
+      "identifier": "cochwy-City_Council_Meeting_part_2_2_11_19",
+      "date": "2019-02-12",
+      "title": "City Council Meeting part 2 (2/11/19)",
+      "repo": "therealwindycity/cheyenne-archives-2018-2021",
+      "release_tag": "speaker-videos-2019-02-12-t_2_2_11_19",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2019-02-12-t_2_2_11_19",
+      "index_path": "speaker-videos/2019-02-12_City_Council_Meeting_part_2_2_11_19/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2019-02-12_City_Council_Meeting_part_2_2_11_19/episode.json",
+      "speakers": 10,
+      "clips": 148,
+      "status": "published"
     }
   }
 }
