@@ -1288,6 +1288,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Cheyenne_Regional_Airport_Expansion": {
+      "identifier": "cochwy-Cheyenne_Regional_Airport_Expansion",
+      "date": "2019-02-04",
+      "title": "Cheyenne Regional Airport Expansion",
+      "repo": "therealwindycity/cheyenne-archives-2018-2021",
+      "release_tag": "speaker-videos-2019-02-04-t_Expansion",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2019-02-04-t_Expansion",
+      "index_path": "speaker-videos/2019-02-04_Cheyenne_Regional_Airport_Expansion/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2019-02-04_Cheyenne_Regional_Airport_Expansion/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
