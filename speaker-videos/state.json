@@ -1275,6 +1275,19 @@
       "speakers": 10,
       "clips": 161,
       "status": "published"
+    },
+    "cochwy-Less_Stress_Proclamation": {
+      "identifier": "cochwy-Less_Stress_Proclamation",
+      "date": "2019-02-06",
+      "title": "Less Stress Proclamation",
+      "repo": "therealwindycity/cheyenne-archives-2018-2021",
+      "release_tag": "speaker-videos-2019-02-06-roclamation",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2019-02-06-roclamation",
+      "index_path": "speaker-videos/2019-02-06_Less_Stress_Proclamation/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2019-02-06_Less_Stress_Proclamation/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
