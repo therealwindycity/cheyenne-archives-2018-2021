@@ -1366,6 +1366,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-2019_State_of_the_City_Address": {
+      "identifier": "cochwy-2019_State_of_the_City_Address",
+      "date": "2019-01-18",
+      "title": "2019 State of the City Address",
+      "repo": "therealwindycity/cheyenne-archives-2018-2021",
+      "release_tag": "speaker-videos-2019-01-18-ity_Address",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2019-01-18-ity_Address",
+      "index_path": "speaker-videos/2019-01-18_2019_State_of_the_City_Address/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2019-01-18_2019_State_of_the_City_Address/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
