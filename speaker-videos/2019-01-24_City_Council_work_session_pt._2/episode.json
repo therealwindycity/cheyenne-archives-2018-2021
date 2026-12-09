@@ -1,0 +1,21 @@
+{
+  "identifier": "cochwy-City_Council_work_session_pt._2",
+  "title": "City Council work session pt. 2",
+  "date": "2019-01-24",
+  "season": 8,
+  "repo": "therealwindycity/cheyenne-archives-2018-2021",
+  "release_tag": "speaker-videos-2019-01-24-ssion_pt._2",
+  "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2019-01-24-ssion_pt._2",
+  "archive_embed_url": "https://archive.org/embed/cochwy-City_Council_work_session_pt._2",
+  "archive_stream_url": "https://archive.org/download/cochwy-City_Council_work_session_pt._2/City_Council_work_session_pt._2.mp4",
+  "cast": [
+    {
+      "speaker": "Speaker_01_Voice_Cluster_01",
+      "clips_count": 1,
+      "size_bytes": 419383534,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/download/speaker-videos-2019-01-24-ssion_pt._2/Speaker_01_Voice_Cluster_01_01_clips.zip"
+    }
+  ],
+  "ordinances": [],
+  "turns_count": 1
+}
