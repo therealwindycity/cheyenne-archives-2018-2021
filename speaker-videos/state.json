@@ -1353,6 +1353,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-City_Council_work_session": {
+      "identifier": "cochwy-City_Council_work_session",
+      "date": "2019-01-22",
+      "title": "City Council work session",
+      "repo": "therealwindycity/cheyenne-archives-2018-2021",
+      "release_tag": "speaker-videos-2019-01-22-ork_session",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2019-01-22-ork_session",
+      "index_path": "speaker-videos/2019-01-22_City_Council_work_session/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2019-01-22_City_Council_work_session/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
