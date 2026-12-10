@@ -1392,6 +1392,19 @@
       "speakers": 8,
       "clips": 46,
       "status": "published"
+    },
+    "cochwy-Depot_Plaza_Free_Wi-Fi_Project_Announcement": {
+      "identifier": "cochwy-Depot_Plaza_Free_Wi-Fi_Project_Announcement",
+      "date": "2019-01-12",
+      "title": "Depot Plaza Free Wi-Fi Project Announcement",
+      "repo": "therealwindycity/cheyenne-archives-2018-2021",
+      "release_tag": "speaker-videos-2019-01-12-nnouncement",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2019-01-12-nnouncement",
+      "index_path": "speaker-videos/2019-01-12_Depot_Plaza_Free_Wi-Fi_Project_Announcement/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2019-01-12_Depot_Plaza_Free_Wi-Fi_Project_Announcement/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
