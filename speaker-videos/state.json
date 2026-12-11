@@ -1470,6 +1470,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Cheyenne_Police_Department_Swearing_In_Ceremony": {
+      "identifier": "cochwy-Cheyenne_Police_Department_Swearing_In_Ceremony",
+      "date": "2018-12-20",
+      "title": "Cheyenne Police Department Swearing In Ceremony",
+      "repo": "therealwindycity/cheyenne-archives-2018-2021",
+      "release_tag": "speaker-videos-2018-12-20-In_Ceremony",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2018-12-20-In_Ceremony",
+      "index_path": "speaker-videos/2018-12-20_Cheyenne_Police_Department_Swearing_In_Ceremony/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2018-12-20_Cheyenne_Police_Department_Swearing_In_Ceremony/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
