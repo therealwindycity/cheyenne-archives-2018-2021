@@ -1444,6 +1444,19 @@
       "speakers": 10,
       "clips": 169,
       "status": "published"
+    },
+    "cochwy-Cheyenne_Fire_Rescue_Bike_Drive": {
+      "identifier": "cochwy-Cheyenne_Fire_Rescue_Bike_Drive",
+      "date": "2018-12-21",
+      "title": "Cheyenne Fire Rescue Bike Drive",
+      "repo": "therealwindycity/cheyenne-archives-2018-2021",
+      "release_tag": "speaker-videos-2018-12-21-_Bike_Drive",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2018-12-21-_Bike_Drive",
+      "index_path": "speaker-videos/2018-12-21_Cheyenne_Fire_Rescue_Bike_Drive/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2018-12-21_Cheyenne_Fire_Rescue_Bike_Drive/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
