@@ -1457,6 +1457,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-What_happens_when_you_don_t_water_your_natural_Christmas_tree_....": {
+      "identifier": "cochwy-What_happens_when_you_don_t_water_your_natural_Christmas_tree_....",
+      "date": "2018-12-21",
+      "title": "What happens when you don't water your natural Christmas tree ....",
+      "repo": "therealwindycity/cheyenne-archives-2018-2021",
+      "release_tag": "speaker-videos-2018-12-21-s_tree_",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2018-12-21-s_tree_",
+      "index_path": "speaker-videos/2018-12-21_What_happens_when_you_don_t_water_your_natural_Ch/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2018-12-21_What_happens_when_you_don_t_water_your_natural_Ch/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
