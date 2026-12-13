@@ -1587,6 +1587,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Laramie_County_Fire_Chiefs_MDA_Chili_Cook-Off_And_Open_House": {
+      "identifier": "cochwy-Laramie_County_Fire_Chiefs_MDA_Chili_Cook-Off_And_Open_House",
+      "date": "2018-10-11",
+      "title": "Laramie County Fire Chiefs MDA Chili Cook-Off And Open House",
+      "repo": "therealwindycity/cheyenne-archives-2018-2021",
+      "release_tag": "speaker-videos-2018-10-11-_Open_House",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2018-10-11-_Open_House",
+      "index_path": "speaker-videos/2018-10-11_Laramie_County_Fire_Chiefs_MDA_Chili_Cook-Off_And/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2018-10-11_Laramie_County_Fire_Chiefs_MDA_Chili_Cook-Off_And/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
