@@ -1574,6 +1574,19 @@
       "speakers": 10,
       "clips": 81,
       "status": "published"
+    },
+    "cochwy-New_Buses_for_Latchkey_Program": {
+      "identifier": "cochwy-New_Buses_for_Latchkey_Program",
+      "date": "2018-10-23",
+      "title": "New Buses for Latchkey Program",
+      "repo": "therealwindycity/cheyenne-archives-2018-2021",
+      "release_tag": "speaker-videos-2018-10-23-key_Program",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2018-10-23-key_Program",
+      "index_path": "speaker-videos/2018-10-23_New_Buses_for_Latchkey_Program/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2018-10-23_New_Buses_for_Latchkey_Program/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
