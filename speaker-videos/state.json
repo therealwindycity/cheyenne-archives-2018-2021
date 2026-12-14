@@ -1639,6 +1639,19 @@
       "speakers": 10,
       "clips": 169,
       "status": "published"
+    },
+    "cochwy-Mayor_Marian_Orr_addressing_crowd_at_Cheyenne_Animal_Shelter_protest": {
+      "identifier": "cochwy-Mayor_Marian_Orr_addressing_crowd_at_Cheyenne_Animal_Shelter_protest",
+      "date": "2018-09-15",
+      "title": "Mayor Marian Orr addressing crowd at Cheyenne Animal Shelter protest",
+      "repo": "therealwindycity/cheyenne-archives-2018-2021",
+      "release_tag": "speaker-videos-2018-09-15-ter_protest",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2018-09-15-ter_protest",
+      "index_path": "speaker-videos/2018-09-15_Mayor_Marian_Orr_addressing_crowd_at_Cheyenne_Ani/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2018-09-15_Mayor_Marian_Orr_addressing_crowd_at_Cheyenne_Ani/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
