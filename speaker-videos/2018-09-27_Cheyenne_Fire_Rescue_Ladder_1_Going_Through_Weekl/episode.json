@@ -1,0 +1,21 @@
+{
+  "identifier": "cochwy-Cheyenne_Fire_Rescue_Ladder_1_Going_Through_Weekly_Test",
+  "title": "Cheyenne Fire Rescue Ladder 1 Going Through Weekly Test",
+  "date": "2018-09-27",
+  "season": 7,
+  "repo": "therealwindycity/cheyenne-archives-2018-2021",
+  "release_tag": "speaker-videos-2018-09-27-Weekly_Test",
+  "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2018-09-27-Weekly_Test",
+  "archive_embed_url": "https://archive.org/embed/cochwy-Cheyenne_Fire_Rescue_Ladder_1_Going_Through_Weekly_Test",
+  "archive_stream_url": "https://archive.org/download/cochwy-Cheyenne_Fire_Rescue_Ladder_1_Going_Through_Weekly_Test/Cheyenne_Fire_Rescue_Ladder_1_Going_Through_Weekly_Test.mp4",
+  "cast": [
+    {
+      "speaker": "Speaker_01_Voice_Cluster_01",
+      "clips_count": 1,
+      "size_bytes": 21685689,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/download/speaker-videos-2018-09-27-Weekly_Test/Speaker_01_Voice_Cluster_01_01_clips.zip"
+    }
+  ],
+  "ordinances": [],
+  "turns_count": 1
+}
