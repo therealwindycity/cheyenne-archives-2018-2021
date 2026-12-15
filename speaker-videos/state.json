@@ -1678,6 +1678,19 @@
       "speakers": 5,
       "clips": 21,
       "status": "published"
+    },
+    "cochwy-Clark_Hose_Company_Bell_Rededication_Ceremony": {
+      "identifier": "cochwy-Clark_Hose_Company_Bell_Rededication_Ceremony",
+      "date": "2018-09-09",
+      "title": "Clark Hose Company Bell Rededication Ceremony",
+      "repo": "therealwindycity/cheyenne-archives-2018-2021",
+      "release_tag": "speaker-videos-2018-09-09-on_Ceremony",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2018-09-09-on_Ceremony",
+      "index_path": "speaker-videos/2018-09-09_Clark_Hose_Company_Bell_Rededication_Ceremony/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2018-09-09_Clark_Hose_Company_Bell_Rededication_Ceremony/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
