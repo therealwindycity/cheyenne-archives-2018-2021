@@ -1,0 +1,45 @@
+{
+  "identifier": "cochwy-City_Council_Meeting_part_2_9_10_18",
+  "title": "City Council Meeting part 2 (9/10/18)",
+  "date": "2018-09-12",
+  "season": 7,
+  "repo": "therealwindycity/cheyenne-archives-2018-2021",
+  "release_tag": "speaker-videos-2018-09-12-t_2_9_10_18",
+  "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2018-09-12-t_2_9_10_18",
+  "archive_embed_url": "https://archive.org/embed/cochwy-City_Council_Meeting_part_2_9_10_18",
+  "archive_stream_url": "https://archive.org/download/cochwy-City_Council_Meeting_part_2_9_10_18/City_Council_Meeting_part_2_9_10_18.mp4",
+  "cast": [
+    {
+      "speaker": "Speaker_01_Voice_Cluster_03",
+      "clips_count": 10,
+      "size_bytes": 28339288,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/download/speaker-videos-2018-09-12-t_2_9_10_18/Speaker_01_Voice_Cluster_03_10_clips.zip"
+    },
+    {
+      "speaker": "Speaker_02_Voice_Cluster_04",
+      "clips_count": 1,
+      "size_bytes": 12946762,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/download/speaker-videos-2018-09-12-t_2_9_10_18/Speaker_02_Voice_Cluster_04_01_clips.zip"
+    },
+    {
+      "speaker": "Speaker_03_Voice_Cluster_01",
+      "clips_count": 3,
+      "size_bytes": 52507287,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/download/speaker-videos-2018-09-12-t_2_9_10_18/Speaker_03_Voice_Cluster_01_03_clips.zip"
+    },
+    {
+      "speaker": "Speaker_04_Voice_Cluster_05",
+      "clips_count": 3,
+      "size_bytes": 14969359,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/download/speaker-videos-2018-09-12-t_2_9_10_18/Speaker_04_Voice_Cluster_05_03_clips.zip"
+    },
+    {
+      "speaker": "Speaker_05_Voice_Cluster_02",
+      "clips_count": 4,
+      "size_bytes": 17306824,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/download/speaker-videos-2018-09-12-t_2_9_10_18/Speaker_05_Voice_Cluster_02_04_clips.zip"
+    }
+  ],
+  "ordinances": [],
+  "turns_count": 21
+}
