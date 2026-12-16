@@ -1704,6 +1704,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Clark_Hose_Company_Bell_Rededication_Invite": {
+      "identifier": "cochwy-Clark_Hose_Company_Bell_Rededication_Invite",
+      "date": "2018-08-29",
+      "title": "Clark Hose Company Bell Rededication Invite",
+      "repo": "therealwindycity/cheyenne-archives-2018-2021",
+      "release_tag": "speaker-videos-2018-08-29-tion_Invite",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2018-08-29-tion_Invite",
+      "index_path": "speaker-videos/2018-08-29_Clark_Hose_Company_Bell_Rededication_Invite/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2018-08-29_Clark_Hose_Company_Bell_Rededication_Invite/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
