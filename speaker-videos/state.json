@@ -1756,6 +1756,11 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Clark_Bell_Gets_New_Home_At_Cheyenne_Fire_Rescue_Station_2_at_514_West_Fox_Farm_Road": {
+      "identifier": "cochwy-Clark_Bell_Gets_New_Home_At_Cheyenne_Fire_Rescue_Station_2_at_514_West_Fox_Farm_Road",
+      "status": "skipped_empty_turns",
+      "date": "2018-08-16"
     }
   }
 }
