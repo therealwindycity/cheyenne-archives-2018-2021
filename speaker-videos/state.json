@@ -1787,6 +1787,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-1931_LaFrance_Fire_Truck": {
+      "identifier": "cochwy-1931_LaFrance_Fire_Truck",
+      "date": "2018-07-23",
+      "title": "1931 LaFrance Fire Truck",
+      "repo": "therealwindycity/cheyenne-archives-2018-2021",
+      "release_tag": "speaker-videos-2018-07-23-_Fire_Truck",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2018-07-23-_Fire_Truck",
+      "index_path": "speaker-videos/2018-07-23_1931_LaFrance_Fire_Truck/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2018-07-23_1931_LaFrance_Fire_Truck/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
