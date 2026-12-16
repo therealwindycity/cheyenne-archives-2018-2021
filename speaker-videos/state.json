@@ -1691,6 +1691,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Cheyenne_Fire_Rescue_MDA_Fill_The_Boot_Campaign": {
+      "identifier": "cochwy-Cheyenne_Fire_Rescue_MDA_Fill_The_Boot_Campaign",
+      "date": "2018-08-31",
+      "title": "Cheyenne Fire Rescue MDA Fill The Boot Campaign",
+      "repo": "therealwindycity/cheyenne-archives-2018-2021",
+      "release_tag": "speaker-videos-2018-08-31-ot_Campaign",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2018-08-31-ot_Campaign",
+      "index_path": "speaker-videos/2018-08-31_Cheyenne_Fire_Rescue_MDA_Fill_The_Boot_Campaign/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2018-08-31_Cheyenne_Fire_Rescue_MDA_Fill_The_Boot_Campaign/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
