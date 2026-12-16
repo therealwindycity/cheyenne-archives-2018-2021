@@ -1774,6 +1774,19 @@
       "speakers": 9,
       "clips": 39,
       "status": "published"
+    },
+    "cochwy-Medicine_Bow_National_Forest_Landscape_Vegetation_Analysis_LaVA": {
+      "identifier": "cochwy-Medicine_Bow_National_Forest_Landscape_Vegetation_Analysis_LaVA",
+      "date": "2018-07-24",
+      "title": "Medicine Bow National Forest Landscape Vegetation Analysis (LaVA)",
+      "repo": "therealwindycity/cheyenne-archives-2018-2021",
+      "release_tag": "speaker-videos-2018-07-24-alysis_LaVA",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2018-07-24-alysis_LaVA",
+      "index_path": "speaker-videos/2018-07-24_Medicine_Bow_National_Forest_Landscape_Vegetation/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2018-07-24_Medicine_Bow_National_Forest_Landscape_Vegetation/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
