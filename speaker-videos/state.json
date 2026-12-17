@@ -1948,6 +1948,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Fifth_Penny_May_22": {
+      "identifier": "cochwy-Fifth_Penny_May_22",
+      "date": "2018-05-23",
+      "title": "Fifth Penny May 22",
+      "repo": "therealwindycity/cheyenne-archives-2018-2021",
+      "release_tag": "speaker-videos-2018-05-23-enny_May_22",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2018-05-23-enny_May_22",
+      "index_path": "speaker-videos/2018-05-23_Fifth_Penny_May_22/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2018-05-23_Fifth_Penny_May_22/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
