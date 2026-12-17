@@ -1922,6 +1922,19 @@
       "identifier": "cochwy-Safety_tips_when_smoking_on_a_deck",
       "status": "skipped_empty_turns",
       "date": "2018-06-01"
+    },
+    "cochwy-City_Council_Meeting_5_29_18": {
+      "identifier": "cochwy-City_Council_Meeting_5_29_18",
+      "date": "2018-05-30",
+      "title": "City Council Meeting (5/29/18)",
+      "repo": "therealwindycity/cheyenne-archives-2018-2021",
+      "release_tag": "speaker-videos-2018-05-30-ing_5_29_18",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2018-05-30-ing_5_29_18",
+      "index_path": "speaker-videos/2018-05-30_City_Council_Meeting_5_29_18/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2018-05-30_City_Council_Meeting_5_29_18/episode.json",
+      "speakers": 10,
+      "clips": 274,
+      "status": "published"
     }
   }
 }
