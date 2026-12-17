@@ -1904,6 +1904,19 @@
       "speakers": 10,
       "clips": 160,
       "status": "published"
+    },
+    "cochwy-Cheyenne_Ice_Events_Center_Bumper_Cars": {
+      "identifier": "cochwy-Cheyenne_Ice_Events_Center_Bumper_Cars",
+      "date": "2018-06-26",
+      "title": "Cheyenne Ice & Events Center Bumper Cars",
+      "repo": "therealwindycity/cheyenne-archives-2018-2021",
+      "release_tag": "speaker-videos-2018-06-26-Bumper_Cars",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2018-06-26-Bumper_Cars",
+      "index_path": "speaker-videos/2018-06-26_Cheyenne_Ice_Events_Center_Bumper_Cars/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2018-06-26_Cheyenne_Ice_Events_Center_Bumper_Cars/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
