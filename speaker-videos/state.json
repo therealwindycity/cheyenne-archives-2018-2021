@@ -1865,6 +1865,19 @@
       "speakers": 10,
       "clips": 29,
       "status": "published"
+    },
+    "cochwy-City_Council_Meeting_6_11_18": {
+      "identifier": "cochwy-City_Council_Meeting_6_11_18",
+      "date": "2018-07-03",
+      "title": "City Council Meeting (6/11/18)",
+      "repo": "therealwindycity/cheyenne-archives-2018-2021",
+      "release_tag": "speaker-videos-2018-07-03-ing_6_11_18",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2018-07-03-ing_6_11_18",
+      "index_path": "speaker-videos/2018-07-03_City_Council_Meeting_6_11_18/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2018-07-03_City_Council_Meeting_6_11_18/episode.json",
+      "speakers": 10,
+      "clips": 207,
+      "status": "published"
     }
   }
 }
