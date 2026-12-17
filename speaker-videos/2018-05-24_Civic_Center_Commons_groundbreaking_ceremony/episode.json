@@ -1,0 +1,21 @@
+{
+  "identifier": "cochwy-Civic_Center_Commons_groundbreaking_ceremony",
+  "title": "Civic Center Commons groundbreaking ceremony",
+  "date": "2018-05-24",
+  "season": 7,
+  "repo": "therealwindycity/cheyenne-archives-2018-2021",
+  "release_tag": "speaker-videos-2018-05-24-ng_ceremony",
+  "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2018-05-24-ng_ceremony",
+  "archive_embed_url": "https://archive.org/embed/cochwy-Civic_Center_Commons_groundbreaking_ceremony",
+  "archive_stream_url": "https://archive.org/download/cochwy-Civic_Center_Commons_groundbreaking_ceremony/Civic_Center_Commons_groundbreaking_ceremony.mp4",
+  "cast": [
+    {
+      "speaker": "Speaker_01_Voice_Cluster_01",
+      "clips_count": 1,
+      "size_bytes": 47697770,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/download/speaker-videos-2018-05-24-ng_ceremony/Speaker_01_Voice_Cluster_01_01_clips.zip"
+    }
+  ],
+  "ordinances": [],
+  "turns_count": 1
+}
