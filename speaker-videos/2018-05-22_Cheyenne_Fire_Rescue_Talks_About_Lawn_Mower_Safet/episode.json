@@ -1,0 +1,21 @@
+{
+  "identifier": "cochwy-Cheyenne_Fire_Rescue_Talks_About_Lawn_Mower_Safety",
+  "title": "Cheyenne Fire Rescue Talks About Lawn Mower Safety",
+  "date": "2018-05-22",
+  "season": 7,
+  "repo": "therealwindycity/cheyenne-archives-2018-2021",
+  "release_tag": "speaker-videos-2018-05-22-ower_Safety",
+  "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2018-05-22-ower_Safety",
+  "archive_embed_url": "https://archive.org/embed/cochwy-Cheyenne_Fire_Rescue_Talks_About_Lawn_Mower_Safety",
+  "archive_stream_url": "https://archive.org/download/cochwy-Cheyenne_Fire_Rescue_Talks_About_Lawn_Mower_Safety/Cheyenne_Fire_Rescue_Talks_About_Lawn_Mower_Safety.mp4",
+  "cast": [
+    {
+      "speaker": "Speaker_01_Voice_Cluster_01",
+      "clips_count": 1,
+      "size_bytes": 7145925,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/download/speaker-videos-2018-05-22-ower_Safety/Speaker_01_Voice_Cluster_01_01_clips.zip"
+    }
+  ],
+  "ordinances": [],
+  "turns_count": 1
+}
