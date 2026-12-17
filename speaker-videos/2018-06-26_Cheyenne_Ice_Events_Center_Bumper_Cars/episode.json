@@ -1,0 +1,21 @@
+{
+  "identifier": "cochwy-Cheyenne_Ice_Events_Center_Bumper_Cars",
+  "title": "Cheyenne Ice & Events Center Bumper Cars",
+  "date": "2018-06-26",
+  "season": 7,
+  "repo": "therealwindycity/cheyenne-archives-2018-2021",
+  "release_tag": "speaker-videos-2018-06-26-Bumper_Cars",
+  "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2018-06-26-Bumper_Cars",
+  "archive_embed_url": "https://archive.org/embed/cochwy-Cheyenne_Ice_Events_Center_Bumper_Cars",
+  "archive_stream_url": "https://archive.org/download/cochwy-Cheyenne_Ice_Events_Center_Bumper_Cars/Cheyenne_Ice_Events_Center_Bumper_Cars.mp4",
+  "cast": [
+    {
+      "speaker": "Speaker_01_Voice_Cluster_01",
+      "clips_count": 1,
+      "size_bytes": 8867672,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/download/speaker-videos-2018-06-26-Bumper_Cars/Speaker_01_Voice_Cluster_01_01_clips.zip"
+    }
+  ],
+  "ordinances": [],
+  "turns_count": 1
+}
