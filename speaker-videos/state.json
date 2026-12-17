@@ -1917,6 +1917,11 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Safety_tips_when_smoking_on_a_deck": {
+      "identifier": "cochwy-Safety_tips_when_smoking_on_a_deck",
+      "status": "skipped_empty_turns",
+      "date": "2018-06-01"
     }
   }
 }
