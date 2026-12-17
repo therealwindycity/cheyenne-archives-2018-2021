@@ -1839,6 +1839,19 @@
       "speakers": 10,
       "clips": 116,
       "status": "published"
+    },
+    "cochwy-Take_a_tour_of_new_Engine_2": {
+      "identifier": "cochwy-Take_a_tour_of_new_Engine_2",
+      "date": "2018-07-05",
+      "title": "Take a tour of new Engine #2",
+      "repo": "therealwindycity/cheyenne-archives-2018-2021",
+      "release_tag": "speaker-videos-2018-07-05-ew_Engine_2",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2018-07-05-ew_Engine_2",
+      "index_path": "speaker-videos/2018-07-05_Take_a_tour_of_new_Engine_2/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2018-07-05_Take_a_tour_of_new_Engine_2/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
