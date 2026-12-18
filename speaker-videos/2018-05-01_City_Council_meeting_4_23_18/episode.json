@@ -1,0 +1,21 @@
+{
+  "identifier": "cochwy-City_Council_meeting_4_23_18",
+  "title": "City Council meeting (4/23/18)",
+  "date": "2018-05-01",
+  "season": 7,
+  "repo": "therealwindycity/cheyenne-archives-2018-2021",
+  "release_tag": "speaker-videos-2018-05-01-ing_4_23_18",
+  "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2018-05-01-ing_4_23_18",
+  "archive_embed_url": "https://archive.org/embed/cochwy-City_Council_meeting_4_23_18",
+  "archive_stream_url": "https://archive.org/download/cochwy-City_Council_meeting_4_23_18/City_Council_meeting_4_23_18.mp4",
+  "cast": [
+    {
+      "speaker": "Speaker_01_Meeting_Chair",
+      "clips_count": 1,
+      "size_bytes": 444872038,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/download/speaker-videos-2018-05-01-ing_4_23_18/Speaker_01_Meeting_Chair_01_clips.zip"
+    }
+  ],
+  "ordinances": [],
+  "turns_count": 1
+}
