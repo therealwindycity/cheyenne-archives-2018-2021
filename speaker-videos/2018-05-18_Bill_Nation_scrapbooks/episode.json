@@ -1,0 +1,21 @@
+{
+  "identifier": "cochwy-Bill_Nation_scrapbooks",
+  "title": "Bill Nation scrapbooks",
+  "date": "2018-05-18",
+  "season": 7,
+  "repo": "therealwindycity/cheyenne-archives-2018-2021",
+  "release_tag": "speaker-videos-2018-05-18-_scrapbooks",
+  "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2018-05-18-_scrapbooks",
+  "archive_embed_url": "https://archive.org/embed/cochwy-Bill_Nation_scrapbooks",
+  "archive_stream_url": "https://archive.org/download/cochwy-Bill_Nation_scrapbooks/Bill_Nation_scrapbooks.mp4",
+  "cast": [
+    {
+      "speaker": "Speaker_01_Voice_Cluster_01",
+      "clips_count": 1,
+      "size_bytes": 11759256,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/download/speaker-videos-2018-05-18-_scrapbooks/Speaker_01_Voice_Cluster_01_01_clips.zip"
+    }
+  ],
+  "ordinances": [],
+  "turns_count": 1
+}
