@@ -1,0 +1,21 @@
+{
+  "identifier": "cochwy-City_of_Cheyenne_Modern_Business",
+  "title": "City of Cheyenne (Modern Business)",
+  "date": "2018-05-07",
+  "season": 7,
+  "repo": "therealwindycity/cheyenne-archives-2018-2021",
+  "release_tag": "speaker-videos-2018-05-07-rn_Business",
+  "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2018-05-07-rn_Business",
+  "archive_embed_url": "https://archive.org/embed/cochwy-City_of_Cheyenne_Modern_Business",
+  "archive_stream_url": "https://archive.org/download/cochwy-City_of_Cheyenne_Modern_Business/City_of_Cheyenne_Modern_Business.mp4",
+  "cast": [
+    {
+      "speaker": "Speaker_01_Voice_Cluster_01",
+      "clips_count": 1,
+      "size_bytes": 22488459,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/download/speaker-videos-2018-05-07-rn_Business/Speaker_01_Voice_Cluster_01_01_clips.zip"
+    }
+  ],
+  "ordinances": [],
+  "turns_count": 1
+}
