@@ -2065,6 +2065,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-City_of_Cheyenne_Modern_Business": {
+      "identifier": "cochwy-City_of_Cheyenne_Modern_Business",
+      "date": "2018-05-07",
+      "title": "City of Cheyenne (Modern Business)",
+      "repo": "therealwindycity/cheyenne-archives-2018-2021",
+      "release_tag": "speaker-videos-2018-05-07-rn_Business",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2018-05-07-rn_Business",
+      "index_path": "speaker-videos/2018-05-07_City_of_Cheyenne_Modern_Business/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2018-05-07_City_of_Cheyenne_Modern_Business/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
