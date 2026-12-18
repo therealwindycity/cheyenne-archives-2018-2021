@@ -2026,6 +2026,19 @@
       "speakers": 10,
       "clips": 251,
       "status": "published"
+    },
+    "cochwy-Cheyenne_Fire_Rescue_talks_about_ladder_safety": {
+      "identifier": "cochwy-Cheyenne_Fire_Rescue_talks_about_ladder_safety",
+      "date": "2018-05-14",
+      "title": "Cheyenne Fire Rescue talks about ladder safety",
+      "repo": "therealwindycity/cheyenne-archives-2018-2021",
+      "release_tag": "speaker-videos-2018-05-14-dder_safety",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2018-05-14-dder_safety",
+      "index_path": "speaker-videos/2018-05-14_Cheyenne_Fire_Rescue_talks_about_ladder_safety/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2018-05-14_Cheyenne_Fire_Rescue_talks_about_ladder_safety/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
