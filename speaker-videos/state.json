@@ -2039,6 +2039,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-2018_Street_Improvement_Press_Conference": {
+      "identifier": "cochwy-2018_Street_Improvement_Press_Conference",
+      "date": "2018-05-10",
+      "title": "2018 Street Improvement Press Conference",
+      "repo": "therealwindycity/cheyenne-archives-2018-2021",
+      "release_tag": "speaker-videos-2018-05-10-_Conference",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2018-05-10-_Conference",
+      "index_path": "speaker-videos/2018-05-10_2018_Street_Improvement_Press_Conference/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2018-05-10_2018_Street_Improvement_Press_Conference/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
