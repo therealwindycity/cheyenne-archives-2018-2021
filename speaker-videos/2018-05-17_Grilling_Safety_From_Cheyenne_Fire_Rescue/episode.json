@@ -1,0 +1,21 @@
+{
+  "identifier": "cochwy-Grilling_Safety_From_Cheyenne_Fire_Rescue",
+  "title": "Grilling Safety From Cheyenne Fire Rescue",
+  "date": "2018-05-17",
+  "season": 7,
+  "repo": "therealwindycity/cheyenne-archives-2018-2021",
+  "release_tag": "speaker-videos-2018-05-17-Fire_Rescue",
+  "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2018-05-17-Fire_Rescue",
+  "archive_embed_url": "https://archive.org/embed/cochwy-Grilling_Safety_From_Cheyenne_Fire_Rescue",
+  "archive_stream_url": "https://archive.org/download/cochwy-Grilling_Safety_From_Cheyenne_Fire_Rescue/Grilling_Safety_From_Cheyenne_Fire_Rescue.mp4",
+  "cast": [
+    {
+      "speaker": "Speaker_01_Voice_Cluster_01",
+      "clips_count": 1,
+      "size_bytes": 5144061,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/download/speaker-videos-2018-05-17-Fire_Rescue/Speaker_01_Voice_Cluster_01_01_clips.zip"
+    }
+  ],
+  "ordinances": [],
+  "turns_count": 1
+}
