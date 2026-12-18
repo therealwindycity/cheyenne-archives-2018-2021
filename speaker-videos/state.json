@@ -2091,6 +2091,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Arbor_Day_Celebration": {
+      "identifier": "cochwy-Arbor_Day_Celebration",
+      "date": "2018-04-30",
+      "title": "Arbor Day Celebration",
+      "repo": "therealwindycity/cheyenne-archives-2018-2021",
+      "release_tag": "speaker-videos-2018-04-30-Celebration",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2018-04-30-Celebration",
+      "index_path": "speaker-videos/2018-04-30_Arbor_Day_Celebration/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2018-04-30_Arbor_Day_Celebration/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
