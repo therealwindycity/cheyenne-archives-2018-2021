@@ -2000,6 +2000,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Grilling_Safety_From_Cheyenne_Fire_Rescue": {
+      "identifier": "cochwy-Grilling_Safety_From_Cheyenne_Fire_Rescue",
+      "date": "2018-05-17",
+      "title": "Grilling Safety From Cheyenne Fire Rescue",
+      "repo": "therealwindycity/cheyenne-archives-2018-2021",
+      "release_tag": "speaker-videos-2018-05-17-Fire_Rescue",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2018-05-17-Fire_Rescue",
+      "index_path": "speaker-videos/2018-05-17_Grilling_Safety_From_Cheyenne_Fire_Rescue/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2018-05-17_Grilling_Safety_From_Cheyenne_Fire_Rescue/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
