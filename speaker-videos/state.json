@@ -2195,6 +2195,19 @@
       "speakers": 10,
       "clips": 162,
       "status": "published"
+    },
+    "cochwy-City_Engineer_Amy_Allen_Swearing-In_Ceremony": {
+      "identifier": "cochwy-City_Engineer_Amy_Allen_Swearing-In_Ceremony",
+      "date": "2018-02-13",
+      "title": "City Engineer, Amy Allen, Swearing-In Ceremony",
+      "repo": "therealwindycity/cheyenne-archives-2018-2021",
+      "release_tag": "speaker-videos-2018-02-13-In_Ceremony",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2018-02-13-In_Ceremony",
+      "index_path": "speaker-videos/2018-02-13_City_Engineer_Amy_Allen_Swearing-In_Ceremony/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2018-02-13_City_Engineer_Amy_Allen_Swearing-In_Ceremony/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
