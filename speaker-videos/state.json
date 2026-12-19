@@ -2247,6 +2247,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Cheyenne_State_of_the_City_Address": {
+      "identifier": "cochwy-Cheyenne_State_of_the_City_Address",
+      "date": "2018-01-09",
+      "title": "Cheyenne State of the City Address",
+      "repo": "therealwindycity/cheyenne-archives-2018-2021",
+      "release_tag": "speaker-videos-2018-01-09-ity_Address",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2018-01-09-ity_Address",
+      "index_path": "speaker-videos/2018-01-09_Cheyenne_State_of_the_City_Address/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2018-01-09_Cheyenne_State_of_the_City_Address/episode.json",
+      "speakers": 6,
+      "clips": 11,
+      "status": "published"
     }
   }
 }
