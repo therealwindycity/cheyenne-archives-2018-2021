@@ -1,0 +1,51 @@
+{
+  "identifier": "cochwy-Cheyenne_State_of_the_City_Address",
+  "title": "Cheyenne State of the City Address",
+  "date": "2018-01-09",
+  "season": 7,
+  "repo": "therealwindycity/cheyenne-archives-2018-2021",
+  "release_tag": "speaker-videos-2018-01-09-ity_Address",
+  "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2018-01-09-ity_Address",
+  "archive_embed_url": "https://archive.org/embed/cochwy-Cheyenne_State_of_the_City_Address",
+  "archive_stream_url": "https://archive.org/download/cochwy-Cheyenne_State_of_the_City_Address/Cheyenne_State_of_the_City_Address.mp4",
+  "cast": [
+    {
+      "speaker": "Speaker_01_Voice_Cluster_01",
+      "clips_count": 3,
+      "size_bytes": 36212569,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/download/speaker-videos-2018-01-09-ity_Address/Speaker_01_Voice_Cluster_01_03_clips.zip"
+    },
+    {
+      "speaker": "Speaker_02_Voice_Cluster_03",
+      "clips_count": 2,
+      "size_bytes": 31730702,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/download/speaker-videos-2018-01-09-ity_Address/Speaker_02_Voice_Cluster_03_02_clips.zip"
+    },
+    {
+      "speaker": "Speaker_03_Voice_Cluster_05",
+      "clips_count": 1,
+      "size_bytes": 4189667,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/download/speaker-videos-2018-01-09-ity_Address/Speaker_03_Voice_Cluster_05_01_clips.zip"
+    },
+    {
+      "speaker": "Speaker_04_Voice_Cluster_02",
+      "clips_count": 2,
+      "size_bytes": 87083871,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/download/speaker-videos-2018-01-09-ity_Address/Speaker_04_Voice_Cluster_02_02_clips.zip"
+    },
+    {
+      "speaker": "Speaker_05_Voice_Cluster_06",
+      "clips_count": 1,
+      "size_bytes": 4568553,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/download/speaker-videos-2018-01-09-ity_Address/Speaker_05_Voice_Cluster_06_01_clips.zip"
+    },
+    {
+      "speaker": "Speaker_06_Voice_Cluster_04",
+      "clips_count": 2,
+      "size_bytes": 40099164,
+      "zip_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/download/speaker-videos-2018-01-09-ity_Address/Speaker_06_Voice_Cluster_04_02_clips.zip"
+    }
+  ],
+  "ordinances": [],
+  "turns_count": 11
+}
