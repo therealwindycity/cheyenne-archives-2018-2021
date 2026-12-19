@@ -2208,6 +2208,19 @@
       "speakers": 1,
       "clips": 1,
       "status": "published"
+    },
+    "cochwy-Stop_Teen_Dating_Violence_Week_proclamation_signing": {
+      "identifier": "cochwy-Stop_Teen_Dating_Violence_Week_proclamation_signing",
+      "date": "2018-02-08",
+      "title": "Stop Teen Dating Violence Week proclamation signing",
+      "repo": "therealwindycity/cheyenne-archives-2018-2021",
+      "release_tag": "speaker-videos-2018-02-08-ion_signing",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2018-02-08-ion_signing",
+      "index_path": "speaker-videos/2018-02-08_Stop_Teen_Dating_Violence_Week_proclamation_signi/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2018-02-08_Stop_Teen_Dating_Violence_Week_proclamation_signi/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
