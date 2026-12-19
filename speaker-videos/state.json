@@ -2169,6 +2169,19 @@
       "speakers": 10,
       "clips": 97,
       "status": "published"
+    },
+    "cochwy-Bloomberg_Philanthropies_Mayors_Challenge_Announcement": {
+      "identifier": "cochwy-Bloomberg_Philanthropies_Mayors_Challenge_Announcement",
+      "date": "2018-02-23",
+      "title": "Bloomberg Philanthropies Mayors Challenge Announcement",
+      "repo": "therealwindycity/cheyenne-archives-2018-2021",
+      "release_tag": "speaker-videos-2018-02-23-nnouncement",
+      "release_url": "https://github.com/therealwindycity/cheyenne-archives-2018-2021/releases/tag/speaker-videos-2018-02-23-nnouncement",
+      "index_path": "speaker-videos/2018-02-23_Bloomberg_Philanthropies_Mayors_Challenge_Announc/SPEAKER_INDEX.md",
+      "episode_json": "speaker-videos/2018-02-23_Bloomberg_Philanthropies_Mayors_Challenge_Announc/episode.json",
+      "speakers": 1,
+      "clips": 1,
+      "status": "published"
     }
   }
 }
